@@ -10,6 +10,4 @@ For the WADS used in my game the link to the file will be found below with the a
 
 * cb_deco: https://www.quaketastic.com/files/texture_wads/cb_deco.zip
 
-* 3ds: Dieter Seelig https://www.gamers.org/pub/idgames2/graphics/texture_wads/3ds.zip
-
 * cb_lab: https://www.quaketastic.com/files/texture_wads/cb_lab.zip
