@@ -26,11 +26,12 @@ The entire level progression in Liminal Core is built around the concept of fals
 However, as the player explores further, they begin to see the cracks — not just in the walls, but in logic itself. Hallways subtly change length, rooms loop, and some areas seem to reconfigure when revisited. Locations once thought empty become filled with movement. Friendly systems turn hostile. What once looked like environmental clutter turns out to be organic growth — or worse, something watching.
 
 ## WAD Textures
-![Screenshot 2025-04-09 104414](https://github.com/user-attachments/assets/2c7a47f8-bc3b-40c2-a964-e89688d9635e)
-![Screenshot 2025-04-09 104509](https://github.com/user-attachments/assets/3a3d04e1-a0ba-4e84-9126-100e09e400a4)
-![Screenshot 2025-04-09 104445](https://github.com/user-attachments/assets/40e1fad0-bbfb-4053-ae38-4118fe33ccbc)
-![Screenshot 2025-04-09 104430](https://github.com/user-attachments/assets/4f5d1df6-1f10-4c63-8b5d-ac9881e54eab)
-![Screenshot 2025-04-09 104358](https://github.com/user-attachments/assets/690d676e-2816-4c58-b191-6ed2908b8848)
+
+![Screenshot 2025-04-09 104445](https://github.com/user-attachments/assets/cf133328-081a-4bdd-a86a-d9cc346988cf)
+![Screenshot 2025-04-09 105235](https://github.com/user-attachments/assets/4071c511-fbe7-44c2-b9b0-bd8419f1bb52)
+![Screenshot 2025-04-09 105212](https://github.com/user-attachments/assets/916eb935-a1d9-47cb-88a4-3887bf590f0a)
+![Screenshot 2025-04-09 104509](https://github.com/user-attachments/assets/e1b461cf-e287-4fa1-b0fc-9bb66582c0b7)
+![Screenshot 2025-04-09 104457](https://github.com/user-attachments/assets/b658c2da-5a2d-41a6-b3e2-1cf4a9d65f9b)
 
 ## Game Video Reference
 ![320576695-53d412d3-bc58-4b3c-b502-f98c2d5ebf2e](https://github.com/user-attachments/assets/2c22afa4-3686-41fc-998b-c14af3be1dd0)
