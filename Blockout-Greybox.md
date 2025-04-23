@@ -19,4 +19,4 @@ Overall, my style is grounded in practical, gameplay-first thinking, but I still
 
 ## Video
 
-Link to video: 
+Link to video: https://youtu.be/Wp4JXtPkr44
