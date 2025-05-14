@@ -12,7 +12,7 @@ This week’s playtest showed that while players are still enjoying the overall 
 
 ## Key Takeaways
 
-* **Navigation is still unclear for many players—especially around elevators and identifying where to go next.**
+* **Navigation is still unclear for many players especially around elevators and identifying where to go next.**
 
 * **Text prompts are disappearing too quickly or aren’t noticeable enough during gameplay.**
 
