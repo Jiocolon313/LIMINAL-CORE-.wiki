@@ -18,8 +18,17 @@ This week’s playtest showed that while players are still enjoying the overall 
 
 * **Combat difficulty is on the higher end for some players, particularly when navigation is already causing confusion.**
 
-* **Pickups are well-received and feel purposeful, helping balance fights without feeling random.**
+* **Pickups are well received and feel purposeful, helping balance fights without feeling random.**
 
 * **Players enjoy the encounter and environmental variety; the map structure is keeping them engaged.**
 
 * **Some areas (like portals or critical objectives) are too easy to miss due to lack of visual emphasis or poor sightlines.**
+
+## Iteration Idea:
+
+* Reducing enemy types as well amount or provide more cover
+
+* Add more pathing directions/optional paths player could take to get to each floor (wooden bridge to keep decay/under construction look)
+
+* Reduce elevator wait time on each floor
+
